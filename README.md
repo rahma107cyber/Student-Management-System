@@ -1,3 +1,6 @@
+Clinic Management System
+
+A web-based system for managing clinic operations, organizing patient information, scheduling appointments, and maintaining medical records.
 # EduTrack – Student Management System
 
 A responsive student management dashboard built with HTML, CSS, and vanilla JavaScript.
